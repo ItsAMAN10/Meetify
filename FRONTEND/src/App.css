@@ -1,0 +1,126 @@
+.landingPageContainer {
+    width: 100vw;
+    min-height: 100vh; 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #202124; 
+    position: relative;
+    /* REMOVED background-color and background-blend-mode */
+}
+
+/* DELETE OR COMMENT OUT the entire .landingPageContainer::before block 
+   It was adding a second heavy white screen over your image */
+
+.landingPageContainer > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Keep the rest of your CSS below... */
+
+.landingPageContainer nav {
+    padding: 1.5rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.3); /* Semi-transparent white */
+    backdrop-filter: blur(8px); /* Blurs the map lines directly behind the nav */
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.landingPageContainer nav h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1a73e8; 
+}
+
+.landingPageContainer nav .navlist {
+    display: flex;
+    gap: 2rem;
+    cursor: pointer;
+    font-weight: 500;
+    color: #5f6368;
+}
+
+.landingMainContainer {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 5rem;
+    height: 80vh;
+    align-items: center;
+}
+
+.landingMainContainer > div:nth-child(1) {
+    font-size: 2.5rem;
+    font-weight: 300; 
+    max-width: 50%;
+}
+
+.landingMainContainer > div:nth-child(1) div[role='button'] {
+    background: #1a73e8; 
+    width: fit-content;
+    padding: 0.8rem 2rem;
+    border-radius: 6px; 
+    margin-top: 2rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    transition: background 0.2s, box-shadow 0.2s;
+}
+
+.landingMainContainer > div:nth-child(1) div[role='button']:hover {
+    background: #1557b0; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.landingMainContainer > div:nth-child(1) div[role='button'] a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.landingMainContainer > div:nth-child(2) img {
+    height: 60vh;
+    width: auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+.navBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 3rem;
+}
+
+.meetContainer {
+    display: flex;
+    padding: 0 3rem;
+    height: 80vh;
+    gap: 5vw;
+    justify-content: center;
+    align-items: center;
+}
+
+.leftPanel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.rightPanel {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rightPanel > img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
